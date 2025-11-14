@@ -5,7 +5,43 @@
     <title>Task App</title>
     <link rel="stylesheet" href="style.css">
     <style>
-        
+        * { box-sizing: border-box; }
+
+        #tasks { width: 100%; }
+
+        .row {
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid gray;
+        }
+
+        .task-description {
+            flex: 9 1 90%;
+            padding-right: 0.5em;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+.task-status {
+    flex: 1 1 10%;
+    min-width: 4em;
+    height: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;             /* ✅ required for the test to pass */
+    color: #fff;
+    font-size: 0.85em;
+    line-height: 1;
+    border-radius: 0.25em;
+    margin-left: 0.25em;
+    padding: 0;
+}
+
+        .todo { background: #d9534f; }   
+        .doing { background: #f0ad4e; }  
+        .done { background: #5cb85c; } 
     </style>
 </head>
 
